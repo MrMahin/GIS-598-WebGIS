@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Urban Tree Explorer</title>
+    <link rel="stylesheet" href="style new.css">
+</head>
+<body>
+    <header>
+        <div class="header-title">
+        <img src="Tree.png" alt="Tree icon">
+        <h1>Phoenix Urban Tree Explorer</h1>
+        </div>
+        <nav><a href="#"> Map </a> <a href="#">About</a></nav>
+    </header>
+<main>
+    <!-- Sidebar contains the map layers and data source information-->
+    <aside class="sidebar">
+        <h2>Layers</h2>
+        <label><input type="checkbox" checked> Tree Locations </label>
+        <label><input type="checkbox"> Tree Canopy </label>
+        <label><input type="checkbox"> Parks </label>
+        <h3>Data Sources</h3>
+        <ul>
+                <a href="https://www.treeequityscore.org/insights/place/phoenix-az" target="_blank">
+                    Tree Equity Score-Phoenix,AZ
+                </a>
+        </ul>
+    </aside>
+    <div class="map-wrapper">
+        <div id="map">Map goes here</div> 
+        <button class="map-control">Locate me</button>
+    </div>
+
+</main>
+<footer><p>GIS 494/598 - Phoenix Urban Tree Explorer</p></footer>
+</body>
+</html>
