@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Shade Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Phoenix Shade Finder</h1>
+        <nav><a href="#"> Map </a> <a href="#">About</a></nav>
+    </header>
+    <p id="demo">I know HTML and CSS.</p>
+    <button id="go">TRY IT</button>
+    <script>document.querySelector("#go").addEventListener("click", function() {
+        document.querySelector("#demo").textContent = "I know JS.";
+    });</script>
+<main>
+    <aside class="sidebar">
+        <h2>Layers</h2>
+        <label><input type="checkbox" checked> Cooling Centers</label>
+        <label><input type="checkbox"> Side Structures</label>
+        <label><input type="checkbox"> Bus Stops</label>
+    </aside>
+    <button onclick="alert('Hello')">Click Me</button>
+    
+    <div class="map-wrapper">
+        <div id="map">Map goes here</div> 
+        <button class="map-control">Locate me</button>
+    </div>
+
+</main>
+<footer><p>GIS 494/598 - Phoenix Shade Finder</p></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Urban Tree Explorer</title>
+    <link rel="stylesheet" href="style new.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="app.js" defer> </script>   
+</head>
+<body>
+    <header>
+        <div class="header-title">
+        <img src="Tree.png" alt="Tree icon">
+        <h1>Phoenix Urban Tree Explorer</h1>
+        </div>
+        <nav><a href="#"> Map </a> <a href="#">About</a></nav>
+    </header>
+<main>
+    <!-- Sidebar contains the map layers and data source information-->
+    <aside class="sidebar">
+        <h2>Layers</h2>
+        <label><input type="checkbox" checked> Tree Locations </label>
+        <label><input type="checkbox"> Tree Canopy </label>
+        <label><input type="checkbox"> Parks </label>
+        <h3>Data Sources</h3>
+        <ul>
+                <a href="https://www.treeequityscore.org/insights/place/phoenix-az" target="_blank">
+                    Tree Equity Score-Phoenix,AZ
+                </a>
+        </ul>
+    </aside>
+    <aside class = "sidebar">
+        <h4>Layers</h4>
+        <label><input type="checkbox" data-layer="centers" checked> Cooling centers </label>
+        <label><input type="checkbox" data-layer="hydration"> Hydration Stations </label>
+        <label><input type="checkbox" data-layer="stops"> Rail stops </label>
+        <label><input type="checkbox" data-layer="cities"> Cities </label>
+    </aside>
+    <div class="map-wrapper">
+        <div id="map">Map goes here</div> 
+        <button id="locate" class="map-control">Locate me</button>
+    </div>
+
+</main>
+<footer><p>GIS 494/598 - Phoenix Urban Tree Explorer</p></footer>
+</body>
+</html>

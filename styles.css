@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, sans-serif;
+}
+li{
+    line-height: 1.6;
+}
+.park{
+    color: darkgreen;
+}
+.monument{
+    color: darkred;
+}
+a:hover{
+    color: darkorange
+}
+#page-title{
+    color: gray;
+}
+#park-list li{
+    color: darkgreen;
+}

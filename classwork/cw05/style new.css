@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh; display: flex; flex-direction: column;
+}
+
+main {
+    flex:1; display: flex; overflow: hidden;   
+}
+.sidebar {
+    width: 300px; 
+    padding: 20px; overflow-y: auto;
+    background-color: #f8f8f8; 
+    border-right: 1px solid #ddd; 
+} 
+.map-wrapper {flex: 1; position: relative;} 
+#map {
+    width: 100%;
+    height: 100%; background: #dfe9f3
+}
+.map-control {
+    position: absolute;
+    top: 16px;
+    right: 16px; z-index: 100;
+    min-width: 44px; min-height: 44px;
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+}
+
+header {
+    background: rgb(125, 139, 0); color: white;
+    padding: 16px 20px;
+}
+/* Flex places the tree icon and title side by side and allign them vertically */
+.header-title{
+    display: flex; align-items: center; gap: 10px;
+}
+.header-title img {
+    width: 50px; height: 50px; object-fit:contain;
+}
+
+header nav a {
+    color: yellow; margin-left: 16px;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #f8f8f8;
+    padding: 8px 20px;
+    font-size: 13px;
+}
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%; max-width: 200px;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+    main {
+        flex-direction: column;
+    }
+    .map-wrapper {
+        flex: none; height: 400px;
+    }
+}
+
+.count-box {background: white; padding: 6px 10px; }
