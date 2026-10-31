@@ -1,0 +1,8 @@
+# <Classwork 04: Architecture Teardown>
+## Mahin Rahman
+### Exercise-1
+### 1: There are 56 hydration stations in Phoenix.
+![Exercise 1 Question 1](image/Ex1_1.png)
+### 2: The Mesa sites that allow pets are First United Methodist Church of Mesa, Outreach Center.
+![Exercise 1 Question 2](image/Ex1_2.png)
+### 
