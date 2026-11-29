@@ -1,4 +1,4 @@
-# <Classwork Number: Architecture Teardown>
+# Classwork 06: GeoServer from Leaflet
 ## Mahin Rahman
 
 Built a Leaflet web map connected to GeoServer using WMS, WFS, and WCS services.
