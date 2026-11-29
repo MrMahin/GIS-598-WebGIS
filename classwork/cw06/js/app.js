@@ -1,6 +1,6 @@
 console.log("app.js loaded");
 
-const WMS = "https://exception-outlet-shaved-satisfaction.trycloudflare.com/geoserver/asu_webgis/wms";
+const WMS = "https://instrumentation-jaguar-bubble-replication.trycloudflare.com/geoserver/asu_webgis/wms";
 let stack = "asu_webgis:shade_finder";
 
 async function getWMSCapabilities() {
@@ -112,7 +112,7 @@ legend.onAdd = function () {
 
 legend.addTo(map);
 
-const WFS = "https://exception-outlet-shaved-satisfaction.trycloudflare.com/geoserver/asu_webgis/wfs";
+const WFS = "https://instrumentation-jaguar-bubble-replication.trycloudflare.com/geoserver/asu_webgis/wfs";
 
 async function getWFSCapabilities() {
     const url = `${WFS}?service=WFS&version=2.0.0&request=GetCapabilities`;
@@ -264,7 +264,7 @@ document.getElementById("dl").addEventListener("click", async () => {
     URL.revokeObjectURL(a.href);
 });
 
-const WCS = "https://exception-outlet-shaved-satisfaction.trycloudflare.com/geoserver/asu_webgis/wcs";
+const WCS = "https://instrumentation-jaguar-bubble-replication.trycloudflare.com/geoserver/asu_webgis/wcs";
 const COV = "asu_webgis__phoenix_metro_dem_3dep_30m";
 
 async function getWCSInfo() {
